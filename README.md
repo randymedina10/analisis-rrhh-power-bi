@@ -4,9 +4,10 @@ Dashboard descriptivo de recursos humanos para estudiar cómo se distribuyen las
 
 ## Resultados del dashboard
 
-- **1.417 empleados** analizados: 1.186 activos y 231 bajas.
-- **16,3 % de rotación** sobre la población mostrada.
+- **1,417 empleados** analizados: 1,186 activos y 231 bajas.
+- **16.3 % de rotación** sobre la población mostrada.
 - **Administración concentra 84 bajas (36 %)**, seguida de Ventas con 52 (23 %).
+- **Ventas tiene la tasa de rotación más alta: 25.1 %** (52 de 207), frente a 20.7 % en Administración (84 de 406).
 - El rango salarial de **6–10 LPA registra 73 bajas**, el mayor recuento entre los rangos visibles.
 
 ## Hallazgo, entregable y limitación
